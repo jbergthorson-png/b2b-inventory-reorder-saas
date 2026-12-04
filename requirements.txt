@@ -6,3 +6,4 @@ boto3
 stripe
 pytest
 requests
+python-multipart
